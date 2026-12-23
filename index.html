@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUCCESS METER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Welcome Page -->
+  <section class="welcome" id="welcome">
+    <h1>SUCCESS METER</h1>
+    <p>Discover your potential. Explore your possibilities.</p>
+    <button id="startBtn">GET STARTED</button>
+  </section>
+
+  <!-- Age Verification -->
+  <section id="agePage" class="hidden">
+    <h2>Age Verification</h2>
+    <p>Are you 14+?</p>
+    <button id="adultBtn">Yes, I am 14+</button>
+    <button id="parentBtn">Use with parental supervision</button>
+    <p id="message"></p>
+  </section>
+
+  <!-- User Details -->
+  <section id="detailsPage" class="hidden">
+    <h2>Tell Us About Yourself</h2>
+    <p>Help us understand your goals.</p>
+
+    <form id="userForm">
+
+      <label>Name</label>
+      <input type="text" id="userName" required>
+
+      <label>Age</label>
+      <input type="number" id="userAge" min="1" max="120" required>
+
+      <label>Average Daily Screen Time</label>
+      <select id="screenTime" required>
+        <option value="">Select</option>
+        <option>Less than 2 hours</option>
+        <option>2–4 hours</option>
+        <option>4–6 hours</option>
+        <option>More than 6 hours</option>
+      </select>
+
+      <label>Education</label>
+      <input type="text" id="education" required>
+
+      <label>Future Goals (Select multiple)</label>
+
+      <div id="goalOptions">
+
+        <label><input type="checkbox" name="goal" value="Sports / Athletics"> Sports / Athletics</label>
+
+        <label><input type="checkbox" name="goal" value="Content Creation"> Content Creation</label>
+
+        <label><input type="checkbox" name="goal" value="Business / Entrepreneurship"> Business / Entrepreneurship</label>
+
+        <label><input type="checkbox" name="goal" value="Technology / Programming"> Technology / Programming</label>
+
+        <label><input type="checkbox" name="goal" value="Education / Academics"> Education / Academics</label>
+
+        <label><input type="checkbox" name="goal" value="Arts / Creativity"> Arts / Creativity</label>
+
+        <label><input type="checkbox" name="goal" value="Entertainment"> Entertainment</label>
+
+        <label><input type="checkbox" name="goal" value="Government Services"> Government Services</label>
+
+        <label><input type="checkbox" name="goal" value="Other"> Other</label>
+
+      </div>
+
+      <input type="text" id="otherGoal" class="hidden" placeholder="Enter your other goal">
+
+      <div id="goalQuestions"></div>
+
+      <label>Do you have even a little interest in studies?</label>
+
+      <select id="studyInterest" required>
+        <option value="">Select</option>
+        <option>Yes</option>
+        <option>A little</option>
+        <option>No</option>
+      </select>
+
+      <button type="submit">Calculate My Results</button>
+
+    </form>
+  </section>
+
+  <!-- Result Page -->
+  <section id="resultPage" class="hidden">
+
+    <h2>Your Success Meter Results</h2>
+
+    <p id="resultGreeting"></p>
+
+    <div class="result">
+      <h3>Potential</h3>
+      <p id="potentialScore">Pending</p>
+    </div>
+
+    <div class="result">
+      <h3>Consistency</h3>
+      <p id="consistencyScore">Pending</p>
+    </div>
+
+    <div class="result">
+      <h3>Skills</h3>
+      <p id="skillsScore">Pending</p>
+    </div>
+
+    <div class="result">
+      <h3>Preparation</h3>
+      <p id="preparationScore">Pending</p>
+    </div>
+
+    <div class="result">
+      <h3>Growth Possibility</h3>
+      <p id="growthScore">Pending</p>
+    </div>
+
+    <p class="disclaimer">
+      Disclaimer: These results are estimates for informational
+      purposes only. They do not guarantee future success.
+    </p>
+<div class="creator-message">
+  <h3>All the Best from Creator 👍</h3>
+  <p>- Ansh Pal</p>
+</div>
+    <button id="restartBtn">Start Again</button>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
